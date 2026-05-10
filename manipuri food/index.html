@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kanglei Kitchen — Authentic Manipuri Cuisine</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">🍛</span>
+        <div>
+          <h1>Kanglei Kitchen</h1>
+          <p>Authentic Manipuri Cuisine</p>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">🌿 100% Authentic Manipuri Flavours</span>
+      <h1 class="hero-title">A Taste of <span>Kanglei</span><br/>Straight from the Heart</h1>
+      <p class="hero-sub">Experience the rich heritage of Manipur through traditional recipes passed down through generations — made with love and served with pride.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>50+</strong><span>Dishes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5k+</strong><span>Happy Guests</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <section class="features-strip">
+    <div class="features-grid">
+      <div class="feature-item">
+        <i class="fas fa-leaf"></i>
+        <div><strong>Farm Fresh</strong><p>Locally sourced organic ingredients</p></div>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-fire-flame-curved"></i>
+        <div><strong>Authentic Recipe</strong><p>Traditional cooking methods</p></div>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-motorcycle"></i>
+        <div><strong>Fast Delivery</strong><p>Delivered hot to your doorstep</p></div>
+      </div>
+      <div class="feature-item">
+        <i class="fas fa-award"></i>
+        <div><strong>Award Winning</strong><p>Best cuisine award 2024</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-main">
+            <img src="eromba2.jpg" alt="Manipuri thali" />
+          </div>
+          <div class="img-side">
+            <img src="kangsoi.jpg" alt="Traditional kitchen" />
+            <div class="about-badge-card">
+              <strong>Est. 2018</strong>
+              <p>Serving Authentic<br/>Manipuri Cuisine</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-label">Our Story</span>
+          <h2>Where Tradition Meets<br/><em>Modern Dining</em></h2>
+          <p>Kanglei Kitchen was born from a deep love for the flavours of Manipur. Every dish we serve carries the soul of our land — from the fiery Eromba to the delicate kangsoi. Our kitchen celebrates the unique culinary heritage of the Valley of Jewels.</p>
+          <p>We source our ingredients directly from local farmers in Imphal, ensuring that every bite is fresh, authentic, and filled with the richness of Manipuri soil.</p>
+          <div class="about-highlights">
+            <div class="highlight"><i class="fas fa-check-circle"></i> No artificial flavouring</div>
+            <div class="highlight"><i class="fas fa-check-circle"></i> Traditional tribal spices</div>
+            <div class="highlight"><i class="fas fa-check-circle"></i> Freshly cooked every day</div>
+            <div class="highlight"><i class="fas fa-check-circle"></i> Vegetarian &amp; non-veg options</div>
+          </div>
+          <a href="#menu" class="btn btn-primary">View Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Serve</span>
+        <h2>Our Signature <em>Menu</em></h2>
+        <p>Handcrafted Manipuri dishes made fresh daily using age-old family recipes</p>
+      </div>
+      <div class="category-filter" id="categoryFilter">
+        <button class="cat-btn active" data-cat="all">All Items</button>
+        <button class="cat-btn" data-cat="rice">Rice &amp; Thali</button>
+        <button class="cat-btn" data-cat="curry">Curries</button>
+        <button class="cat-btn" data-cat="snacks">Snacks</button>
+        <button class="cat-btn" data-cat="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-label">Food Gallery</span>
+        <h2>A Feast for the <em>Eyes</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item tall">
+          <img src="kheer.jpg" alt="Black Rice Kheer"/>
+          <div class="gallery-overlay"><span>Chakhao Kheer</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="eromba2.jpg" alt="Eromba"/>
+          <div class="gallery-overlay"><span>Eromba</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="kangsoi.jpg" alt="Kangsoi"/>
+          <div class="gallery-overlay"><span>Kangsoi</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="yongchaksingju.jpg" alt="Yongchak Singju"/>
+          <div class="gallery-overlay"><span>Yongchak Singju</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="paknam.jpg" alt="Paknam"/>
+          <div class="gallery-overlay"><span>Paknam</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="nga-atoiba.jpg" alt="Nga Atoiba"/>
+          <div class="gallery-overlay"><span>Nga Atoiba</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Guest Reviews</span>
+        <h2>What People <em>Say</em></h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Eromba was absolutely divine! Reminded me of my grandmother's cooking in Imphal. Best Manipuri food outside of home!"</p>
+          <div class="reviewer"><img src="IMG_2703.jpeg" alt="Kabita Khumanthem"/><div><strong>Kabita Khumanthem</strong><span>Imphal, Manipur</span></div></div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"The kangsoi vegetable curry was so fresh and flavourful. Kanglei Kitchen keeps the tradition alive — highly recommend the full thali!"</p>
+          <div class="reviewer"><img src="IMG_1291.jpeg" alt="Lily Yumnam"/><div><strong>Lily Yumnam</strong><span>Bishnupur, Manipur</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Perfectly spiced Singju and the most amazing Kangsoi! The food arrived hot and fresh. Will definitely order again."</p>
+          <div class="reviewer"><img src="IMG_2704.jpeg" alt="Thomba Abujam"/><div><strong>Thomba Abujam</strong><span>New Delhi</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Help Centre</span>
+        <h2>Frequently Asked <em>Questions</em></h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">Do you offer home delivery? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Yes! We offer home delivery across Imphal city. Orders can be placed via WhatsApp or directly through our website. Delivery usually takes 30–45 minutes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Are your ingredients locally sourced? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Absolutely. We source all our vegetables, herbs, and spices directly from local farmers in the Imphal valley. This keeps our dishes authentic and supports the local community.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you have vegetarian options? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Yes! Many of our signature dishes like Chamthong, Kangsoi, Singju, and the Vegetarian Thali are completely vegetarian and packed with flavour.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I place bulk orders for events? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>We love catering for events! From family gatherings to corporate lunches, we offer customised bulk order packages. Please contact us at least 24 hours in advance.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What payment methods do you accept? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>We accept Cash on Delivery, UPI (GPay, PhonePe, Paytm), and bank transfer. Payment details are shared over WhatsApp upon order confirmation.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How spicy is Manipuri food? <i class="fas fa-chevron-down"></i></button>
+          <div class="faq-a"><p>Manipuri cuisine is known for its bold and spicy flavours, especially from the king chilli (Umorok). However, we can customise spice levels upon request — just mention your preference when ordering.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get in Touch</span>
+        <h2>Visit or <em>Order Now</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <div><strong>Location</strong><p>Changangei Mayai Leikai, Imphal West<br/>Manipur — 795140</p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-clock"></i>
+            <div><strong>Hours</strong><p>Mon–Sat: 10am – 10pm<br/>Sunday: 11am – 9pm</p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <div><strong>Phone / WhatsApp</strong><p>+91 87875 00511</p></div>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div><strong>Email</strong><p>hello@kangleikitchen.in</p></div>
+          </div>
+          <a href="https://wa.me/918787500511?text=Hi%2C%20I%20want%20to%20place%20an%20order%20from%20Kanglei%20Kitchen!" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-map">
+          <iframe
+           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3622.8623584843826!2d93.89128617514878!3d24.76590797799111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3749290006d6c0ef%3A0x4f20fadc54ffbf5e!2sChangangei%20mayai%20leikai!5e0!3m2!1sen!2sin!4v1778378542593!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Kanglei Kitchen Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🍛 Kanglei Kitchen</div>
+          <p>Celebrating the authentic flavours of Manipur. Every dish tells a story from the land of Manipur.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Specials</h4>
+          <ul>
+            <li><a href="#">Eromba</a></li>
+            <li><a href="#">Nga-atoiba tongba</a></li>
+            <li><a href="#">Kangsoi</a></li>
+            <li><a href="#">Singju</a></li>
+            <li><a href="#">Manipuri Thali</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for weekly specials and new dishes!</p>
+          <div class="newsletter-form">
+            <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" aria-label="Email address" />
+            <button id="newsletterBtn" type="button">Subscribe</button>
+          </div>
+          <p class="newsletter-msg" id="newsletterMsg"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Kanglei Kitchen. All Rights Reserved. Crafted with ❤️ in Manipur</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Order</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-bowl-food"></i>
+        <p>Your cart is empty</p>
+        <span>Add some delicious Manipuri dishes!</span>
+      </div>
+      <div id="cartItems"></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-summary">
+        <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+        <div class="summary-row"><span>Delivery</span><span class="green">FREE</span></div>
+        <div class="summary-row total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      </div>
+      <button class="whatsapp-order-btn" id="whatsappOrderBtn">
+        <i class="fab fa-whatsapp"></i> Place Order via WhatsApp
+      </button>
+      <button class="clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
